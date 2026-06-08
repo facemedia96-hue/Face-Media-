@@ -1,0 +1,99 @@
+<!<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Face Media</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0d0d0d;color:#fff;scroll-behavior:smooth}
+header{position:sticky;top:0;background:#111;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;z-index:1000}
+.logo{color:#e11d2e;font-size:24px;font-weight:bold}
+nav a{color:#fff;text-decoration:none;margin-left:15px}
+nav a:hover{color:#e11d2e}
+.hero{height:85vh;background:url('face.jpg') center/cover no-repeat;display:flex;justify-content:center;align-items:center;text-align:center;position:relative}
+.hero:before{content:'';position:absolute;inset:0;background:rgba(0,0,0,.65)}
+.hero-content{position:relative;z-index:2}
+.hero h1{font-size:3rem}
+.section{padding:60px 20px;max-width:1200px;margin:auto}
+h2{color:#e11d2e;margin-bottom:20px}
+.ticker{background:#e11d2e;padding:10px;overflow:hidden;white-space:nowrap}
+.ticker span{display:inline-block;padding-left:100%;animation:scroll 20s linear infinite}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+.search{width:100%;padding:12px;background:#1a1a1a;border:none;color:white;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:#1a1a1a;border-radius:12px;overflow:hidden;transition:.3s}
+.card:hover{transform:translateY(-5px)}
+.card img{width:100%;height:180px;object-fit:cover}
+.card-content{padding:15px}
+.btn{display:inline-block;background:#e11d2e;color:#fff;padding:12px 18px;text-decoration:none;border-radius:6px}
+input,textarea{width:100%;padding:12px;margin:8px 0;background:#1a1a1a;border:none;color:#fff}
+button{background:#e11d2e;color:#fff;border:none;padding:12px 18px;cursor:pointer}
+footer{text-align:center;padding:25px;background:#000;color:#888}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">FACE MEDIA</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#investigations">Investigations</a>
+<a href="#article">Article</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="ticker"><span>BREAKING NEWS: Accountability • Transparency • Investigations • Citizen Journalism • Face Media</span></div>
+
+<section class="hero" id="home">
+<div class="hero-content">
+<h1>Truth. Accountability. Exposure.</h1>
+<p>We Don't Report Stories. We Expose Truth.</p><br>
+<a href="#contact" class="btn">Submit a Tip</a>
+</div>
+</section>
+
+<section class="section" id="investigations">
+<h2>Featured Investigations</h2>
+<input class="search" placeholder="Search investigations...">
+<div class="grid">
+<div class="card"><img src="face.jpg"><div class="card-content"><h3>Corruption in Infrastructure</h3><p>Examining stalled public projects and missing funds.</p></div></div>
+<div class="card"><img src="face.jpg"><div class="card-content"><h3>Health Sector Leak</h3><p>Tracking procurement irregularities and spending gaps.</p></div></div>
+<div class="card"><img src="face.jpg"><div class="card-content"><h3>Education Funding Crisis</h3><p>Investigating ghost projects and budget misuse.</p></div></div>
+</div>
+</section>
+
+<section class="section" id="article">
+<h2>Featured Article</h2>
+<div class="card">
+<img src="face.jpg">
+<div class="card-content">
+<h3>Government Spending Exposed</h3>
+<p><strong>By Face Media | 2026</strong></p><br>
+<p>A long-form investigative report exploring public expenditure, procurement systems, accountability mechanisms, and the impact of governance decisions on ordinary citizens.</p>
+</div>
+</div>
+</section>
+
+<section class="section" id="about">
+<h2>About Face Media</h2>
+<p>Face Media is an investigative newsroom dedicated to truth, accountability, transparency, and citizen-centered journalism. Our mission is to highlight issues of public interest and promote informed civic engagement.</p><br>
+<img src="face.jpg" style="width:100%;border-radius:12px;">
+</section>
+
+<section class="section" id="contact">
+<h2>Send a Tip</h2>
+<input type="text" placeholder="Name (optional)">
+<input type="email" placeholder="Email (optional)">
+<textarea rows="6" placeholder="Your message..."></textarea>
+<button onclick="alert('Tip submitted successfully!')">Submit</button>
+</section>
+
+<footer>
+© 2026 Face Media — Truth. Accountability. Exposure.
+</footer>
+
+</body>
+  </html>
